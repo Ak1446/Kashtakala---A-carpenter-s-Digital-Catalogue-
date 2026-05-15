@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "522140550749",
+    "project_id": "kashtakala-9332d",
+    "storage_bucket": "kashtakala-9332d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522140550749:android:8d721c62989ea73dc42fb4",
+        "android_client_info": {
+          "package_name": "com.example.kashtakala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5VZc4LI_2FN4x0hGe103Jt66eVNdbigg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
